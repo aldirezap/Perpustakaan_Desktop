@@ -67,7 +67,7 @@ where
 			</staticText>
 			<image>
 				<reportElement uuid="7d7c50f2-e796-4c52-a896-0d8369d4eda7" x="109" y="0" width="108" height="79"/>
-				<imageExpression><![CDATA["E:\\Kuliah\\KP\\Program\\Perpustakaan Smansagas\\src\\image\\logo.jpeg"]]></imageExpression>
+				<imageExpression><![CDATA["image/logo.jpeg"]]></imageExpression>
 			</image>
 		</band>
 	</title>

@@ -63,7 +63,7 @@ where tgl_kembali between $P{pdari} and $P{psampai}]]>
 			</staticText>
 			<image>
 				<reportElement uuid="927cac5e-66e5-46b2-a66f-724b77803320" x="10" y="0" width="96" height="79"/>
-				<imageExpression><![CDATA["E:\\Kuliah\\KP\\Program\\Perpustakaan Smansagas\\src\\image\\logo.jpeg"]]></imageExpression>
+				<imageExpression><![CDATA["image/logo.jpeg"]]></imageExpression>
 			</image>
 		</band>
 	</title>

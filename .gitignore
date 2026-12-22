@@ -1,0 +1,15 @@
+# hasil build
+build/
+dist/
+*.class
+
+# konfigurasi lokal berisi password database
+db.properties
+
+# NetBeans lokal
+nbproject/private/
+
+# arsip & catatan kerja lokal
+backup/
+.superpowers/
+docs/superpowers/

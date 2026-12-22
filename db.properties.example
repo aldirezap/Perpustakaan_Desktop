@@ -1,0 +1,4 @@
+# Salin file ini menjadi db.properties lalu isi password MySQL Anda.
+url=jdbc:mysql://127.0.0.1:3306/perpus_smansagas?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Jakarta&connectTimeout=5000
+user=root
+password=

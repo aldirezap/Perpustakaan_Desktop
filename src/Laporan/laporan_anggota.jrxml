@@ -53,7 +53,7 @@ FROM
 			</line>
 			<image>
 				<reportElement uuid="6bc5760a-3be6-4c06-8fc6-e929ca1aa56d" x="0" y="0" width="149" height="90"/>
-				<imageExpression><![CDATA["E:\\Kuliah\\KP\\Program\\Perpustakaan Smansagas\\src\\image\\logo.jpeg"]]></imageExpression>
+				<imageExpression><![CDATA["image/logo.jpeg"]]></imageExpression>
 			</image>
 		</band>
 	</title>
